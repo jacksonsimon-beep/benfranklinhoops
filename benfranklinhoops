@@ -1,0 +1,16 @@
+benfranklinhoops/
+│
+├── index.html
+├── schedule.html
+├── roster.html
+├── news.html
+├── media.html
+├── contact.html
+│
+├── assets/
+│   ├── logo.png          ← use your uploaded Vikings logo
+│   ├── favicon.ico       ← export a 32×32 version of logo
+│   ├── style.css
+│   └── script.js
+│
+└── README.md
